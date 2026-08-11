@@ -1,0 +1,15 @@
+# Core runtime.
+pillow>=10.0
+mss>=9.0
+
+# OCR: pick at least one.  winsdk uses the OCR engine already present in
+# Windows 10 and needs no separate install, so it is the default choice.
+winsdk>=1.0.0b10; sys_platform == "win32"
+
+# Optional, faster and more accurate, but needs the Tesseract binary:
+#   winget install UB-Mannheim.TesseractOCR
+# pytesseract>=0.3.10
+
+# Optional, pure-pip ONNX models (~100 MB), no system component:
+# rapidocr-onnxruntime>=1.3
+# numpy>=1.26
